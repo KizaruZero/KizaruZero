@@ -64,55 +64,55 @@ Sunday                   372 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-C#                       5 hrs 26 mins       ██████████████░░░░░░░░░░░   54.77 % 
-Python                   1 hr 58 mins        █████░░░░░░░░░░░░░░░░░░░░   19.89 % 
-Markdown                 1 hr 8 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.51 % 
-Other                    26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
-XML                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
+C#                       5 hrs 24 mins       ████████████████░░░░░░░░░   63.32 % 
+Python                   1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
+Markdown                 39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
+XML                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
+Other                    10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 24 mins       ████████████████░░░░░░░░░   64.40 % 
-Claude Code              3 hrs 3 mins        ████████░░░░░░░░░░░░░░░░░   30.73 % 
-Antigravity IDE          28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
+VS Code                  5 hrs 29 mins       ████████████████░░░░░░░░░   64.25 % 
+Claude Code              2 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   30.09 % 
+Antigravity IDE          28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
 Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🐱‍💻 Projects: 
-evoq-eprocurement-backend7 hrs 11 mins       ██████████████████░░░░░░░   72.35 % 
-cakrawala                1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.42 % 
-odoo                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.23 % 
-evoq-eprocurement-backend24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
-LevelUP                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.36 % 
+evoq-eprocurement-backend6 hrs 13 mins       ██████████████████░░░░░░░   72.88 % 
+cakrawala                1 hr 43 mins        █████░░░░░░░░░░░░░░░░░░░░   20.27 % 
+odoo                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
+LevelUP                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
+evoq-frontend            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
 
 💻 Operating System: 
-Windows                  9 hrs 56 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 32 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 27 mins (54.98%)
+⏱ AI Coding Time: 4 hrs 38 mins (54.36%)
 
-✍️ 4,984 lines written by AI, 713 lines written by hand (87.48% AI-written)
+✍️ 4,289 lines written by AI, 706 lines written by hand (85.87% AI-written)
 
-🔤 4,113,463 Input Tokens, 548,092 Output Tokens
+🔤 3,674,307 Input Tokens, 486,519 Output Tokens
 
-💵 $52.30 Estimated AI Cost This Week
+💵 $46.43 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 101 AI Prompts
+🧠 10 AI Sessions, 90 AI Prompts
 
-Opus                     5,185 lines         █████████████████████████   100.00 % 
+Opus                     4,301 lines         █████████████████████████   100.00 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 87.48% of written lines came from AI
-📄 Detailed Prompter — average 702 characters per prompt
-🔁 Iterative Prompter — average 8 prompts per session
-🚀 High AI Trust — 15.39% of changed lines were hand-edited
+🤖 AI-Driven — 85.87% of written lines came from AI
+📄 Detailed Prompter — average 585 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🚀 High AI Trust — 17.76% of changed lines were hand-edited
 ```
 
 
- Last Updated on 04/12/2026 12:02:28 UTC
+ Last Updated on 05/12/2026 05:10:56 UTC
 <!--END_SECTION:waka-->
 
 ## WakaTime Yearly Heatmap
