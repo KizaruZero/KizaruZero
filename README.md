@@ -21,9 +21,9 @@
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kizaruzero&" alt="kizaruzero" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C845%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C849%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-243%20hrs%2036%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-248%20hrs%2028%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -64,55 +64,56 @@ Sunday                   372 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-C#                       5 hrs 24 mins       ████████████████░░░░░░░░░   63.32 % 
-Python                   1 hr 38 mins        █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
-Markdown                 39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
-XML                      24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
-Other                    10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
+C#                       4 hrs 20 mins       ███████████░░░░░░░░░░░░░░   42.75 % 
+Markdown                 1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.83 % 
+Python                   1 hr 38 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Other                    49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
+SQL                      45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
 
 🔥 Editors: 
-VS Code                  5 hrs 29 mins       ████████████████░░░░░░░░░   64.25 % 
-Claude Code              2 hrs 34 mins       ████████░░░░░░░░░░░░░░░░░   30.09 % 
-Antigravity IDE          28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-Antigravity Desktop      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+VS Code                  3 hrs 43 mins       █████████░░░░░░░░░░░░░░░░   36.65 % 
+Claude Code              3 hrs 15 mins       ████████░░░░░░░░░░░░░░░░░   32.04 % 
+Antigravity IDE          1 hr 45 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.36 % 
+Antigravity Desktop      1 hr 13 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.99 % 
+Visual Studio            11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.96 % 
 
 🐱‍💻 Projects: 
-evoq-eprocurement-backend6 hrs 13 mins       ██████████████████░░░░░░░   72.88 % 
-cakrawala                1 hr 43 mins        █████░░░░░░░░░░░░░░░░░░░░   20.27 % 
-odoo                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.92 % 
-LevelUP                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
-evoq-frontend            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 % 
+evoq-eprocurement-backend6 hrs 51 mins       █████████████████░░░░░░░░   67.46 % 
+cakrawala                1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
+evoq-frontend            40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+odoo                     25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.14 % 
+Unknown Project          12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.05 % 
 
 💻 Operating System: 
-Windows                  8 hrs 32 mins       █████████████████████████   100.00 % 
+Windows                  10 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 38 mins (54.36%)
+⏱ AI Coding Time: 8 hrs 13 mins (80.89%)
 
-✍️ 4,289 lines written by AI, 706 lines written by hand (85.87% AI-written)
+✍️ 3,194 lines written by AI, 24 lines written by hand (99.25% AI-written)
 
-🔤 3,674,307 Input Tokens, 486,519 Output Tokens
+🔤 4,166,740 Input Tokens, 468,415 Output Tokens
 
-💵 $46.43 Estimated AI Cost This Week
+💵 $49.12 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 90 AI Prompts
+🧠 12 AI Sessions, 168 AI Prompts
 
-Opus                     4,301 lines         █████████████████████████   100.00 % 
+Opus                     3,200 lines         █████████████████████████   100.00 % 
 Fable                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 85.87% of written lines came from AI
-📄 Detailed Prompter — average 585 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 17.76% of changed lines were hand-edited
+🤖 AI-Driven — 99.25% of written lines came from AI
+📄 Detailed Prompter — average 613 characters per prompt
+🔁 Iterative Prompter — average 14 prompts per session
+🚀 High AI Trust — 4.96% of changed lines were hand-edited
 ```
 
 
- Last Updated on 07/12/2026 05:09:53 UTC
+ Last Updated on 08/12/2026 09:01:21 UTC
 <!--END_SECTION:waka-->
 
 ## WakaTime Yearly Heatmap
