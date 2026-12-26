@@ -27,7 +27,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 735.4 kB Used in GitHub's Storage 
+> 📦 735.5 kB Used in GitHub's Storage 
  > 
 > 🏆 335 Contributions in the Year 2026
  > 
@@ -64,53 +64,50 @@ Sunday                   372 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-C#                       2 hrs 17 mins       ██████████░░░░░░░░░░░░░░░   40.70 % 
-Markdown                 1 hr 22 mins        ██████░░░░░░░░░░░░░░░░░░░   24.51 % 
-Other                    41 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
-SQL                      27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Binary                   19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
+C#                       1 hr 45 mins        ███████████░░░░░░░░░░░░░░   43.71 % 
+Markdown                 1 hr 10 mins        ███████░░░░░░░░░░░░░░░░░░   29.29 % 
+SQL                      27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
+Binary                   18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
+Other                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 27 mins       ███████████████░░░░░░░░░░   61.39 % 
-Claude Code              1 hr 43 mins        ████████░░░░░░░░░░░░░░░░░   30.70 % 
-Visual Studio            22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
-Antigravity IDE          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+VS Code                  2 hrs 39 mins       ████████████████░░░░░░░░░   65.87 % 
+Claude Code              1 hr 3 mins         ███████░░░░░░░░░░░░░░░░░░   26.32 % 
+Visual Studio            18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
 
 🐱‍💻 Projects: 
-evoq-eprocurement-backend4 hrs 48 mins       █████████████████████░░░░   85.49 % 
-evoq-frontend            33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-evoq-eprocurement-backend11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-evoq-eprocurement-backend4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
+evoq-eprocurement-backend3 hrs 35 mins       ██████████████████████░░░   89.13 % 
+evoq-frontend            15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+evoq-eprocurement-backend11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
 
 💻 Operating System: 
-Windows                  5 hrs 37 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 1 min         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 26 mins (60.96%)
+⏱ AI Coding Time: 2 hrs 17 mins (56.97%)
 
-✍️ 3,604 lines written by AI, 376 lines written by hand (90.55% AI-written)
+✍️ 3,319 lines written by AI, 250 lines written by hand (93.0% AI-written)
 
-🔤 3,619,074 Input Tokens, 354,243 Output Tokens
+🔤 2,879,724 Input Tokens, 285,843 Output Tokens
 
-💵 $29.61 Estimated AI Cost This Week
+💵 $23.64 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 78 AI Prompts
+🧠 10 AI Sessions, 45 AI Prompts
 
-Opus                     3,604 lines         █████████████████████████   100.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     3,319 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 90.55% of written lines came from AI
-📚 Verbose Prompter — average 2,110 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 10.73% of changed lines were hand-edited
+🤖 AI-Driven — 93.0% of written lines came from AI
+📚 Verbose Prompter — average 2,418 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 8.29% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 03:52:46 UTC
+ Last Updated on 26/12/2026 03:49:49 UTC
 <!--END_SECTION:waka-->
 
 ## WakaTime Yearly Heatmap
