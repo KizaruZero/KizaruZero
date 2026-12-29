@@ -21,9 +21,9 @@
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kizaruzero&" alt="kizaruzero" /></p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C877%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C879%20hrs%2013%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-267%20hrs%2048%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-268%20hrs%2055%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -64,50 +64,51 @@ Sunday                   372 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-C#                       1 hr 45 mins        ███████████░░░░░░░░░░░░░░   43.71 % 
-Markdown                 1 hr 10 mins        ███████░░░░░░░░░░░░░░░░░░   29.29 % 
-SQL                      27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
-Binary                   18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
-Other                    8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
+C#                       2 hrs 1 min         █████████░░░░░░░░░░░░░░░░   37.31 % 
+Markdown                 1 hr 17 mins        ██████░░░░░░░░░░░░░░░░░░░   23.80 % 
+Binary                   35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
+SQL                      31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
+JSON                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 39 mins       ████████████████░░░░░░░░░   65.87 % 
-Claude Code              1 hr 3 mins         ███████░░░░░░░░░░░░░░░░░░   26.32 % 
-Visual Studio            18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
+VS Code                  3 hrs 19 mins       ███████████████░░░░░░░░░░   61.44 % 
+Claude Code              1 hr 31 mins        ███████░░░░░░░░░░░░░░░░░░   28.21 % 
+Visual Studio            33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
 
 🐱‍💻 Projects: 
-evoq-eprocurement-backend3 hrs 35 mins       ██████████████████████░░░   89.13 % 
-evoq-frontend            15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
-evoq-eprocurement-backend11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.57 % 
+evoq-eprocurement-backend4 hrs 39 mins       █████████████████████░░░░   85.98 % 
+evoq-eprocurement-backend27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+evoq-frontend            14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
+evoq-eprocurement-backend3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
 
 💻 Operating System: 
-Windows                  4 hrs 1 min         █████████████████████████   100.00 % 
+Windows                  5 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 17 mins (56.97%)
+⏱ AI Coding Time: 3 hrs 9 mins (58.43%)
 
-✍️ 3,319 lines written by AI, 250 lines written by hand (93.0% AI-written)
+✍️ 3,680 lines written by AI, 5,723 lines written by hand (39.14% AI-written)
 
-🔤 2,879,724 Input Tokens, 285,843 Output Tokens
+🔤 3,083,304 Input Tokens, 383,737 Output Tokens
 
-💵 $23.64 Estimated AI Cost This Week
+💵 $29.18 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 45 AI Prompts
+🧠 9 AI Sessions, 53 AI Prompts
 
-Opus                     3,319 lines         █████████████████████████   100.00 % 
+Opus                     3,701 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 93.0% of written lines came from AI
-📚 Verbose Prompter — average 2,418 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 8.29% of changed lines were hand-edited
+⚖️ Balanced with AI — 39.14% of written lines came from AI
+📚 Verbose Prompter — average 3,002 characters per prompt
+🔁 Iterative Prompter — average 6 prompts per session
+🔍 Hands-On Reviewer — 60.96% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/12/2026 03:53:55 UTC
+ Last Updated on 29/12/2026 05:17:45 UTC
 <!--END_SECTION:waka-->
 
 ## WakaTime Yearly Heatmap
