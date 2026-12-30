@@ -64,51 +64,51 @@ Sunday                   372 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-C#                       2 hrs 1 min         █████████░░░░░░░░░░░░░░░░   37.31 % 
-Markdown                 1 hr 17 mins        ██████░░░░░░░░░░░░░░░░░░░   23.80 % 
-Binary                   35 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-SQL                      31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-JSON                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
+C#                       1 hr 6 mins         ███████░░░░░░░░░░░░░░░░░░   28.00 % 
+Markdown                 59 mins             ██████░░░░░░░░░░░░░░░░░░░   25.18 % 
+Binary                   33 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
+JSON                     28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
+SQL                      18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 19 mins       ███████████████░░░░░░░░░░   61.44 % 
-Claude Code              1 hr 31 mins        ███████░░░░░░░░░░░░░░░░░░   28.21 % 
-Visual Studio            33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+VS Code                  2 hrs 11 mins       ██████████████░░░░░░░░░░░   55.30 % 
+Claude Code              1 hr 14 mins        ████████░░░░░░░░░░░░░░░░░   31.22 % 
+Visual Studio            32 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
 
 🐱‍💻 Projects: 
-evoq-eprocurement-backend4 hrs 39 mins       █████████████████████░░░░   85.98 % 
-evoq-eprocurement-backend27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
-evoq-frontend            14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
-evoq-eprocurement-backend3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+evoq-eprocurement-backend3 hrs 13 mins       ████████████████████░░░░░   81.24 % 
+evoq-eprocurement-backend27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
+evoq-frontend            13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+evoq-eprocurement-backend3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
 
 💻 Operating System: 
-Windows                  5 hrs 24 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 57 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 9 mins (58.43%)
+⏱ AI Coding Time: 2 hrs 20 mins (59.0%)
 
-✍️ 3,680 lines written by AI, 5,723 lines written by hand (39.14% AI-written)
+✍️ 3,194 lines written by AI, 5,494 lines written by hand (36.76% AI-written)
 
-🔤 3,083,304 Input Tokens, 383,737 Output Tokens
+🔤 2,210,597 Input Tokens, 277,648 Output Tokens
 
-💵 $29.18 Estimated AI Cost This Week
+💵 $20.97 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 53 AI Prompts
+🧠 6 AI Sessions, 36 AI Prompts
 
-Opus                     3,701 lines         █████████████████████████   100.00 % 
+Opus                     3,215 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 39.14% of written lines came from AI
-📚 Verbose Prompter — average 3,002 characters per prompt
+⚖️ Balanced with AI — 36.76% of written lines came from AI
+📚 Verbose Prompter — average 3,625 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🔍 Hands-On Reviewer — 60.96% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 63.19% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 05:17:45 UTC
+ Last Updated on 30/12/2026 04:07:25 UTC
 <!--END_SECTION:waka-->
 
 ## WakaTime Yearly Heatmap
